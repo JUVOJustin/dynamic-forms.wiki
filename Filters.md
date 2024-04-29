@@ -3,7 +3,7 @@
 **Filter Hook:** `dynamic_forms/parse/field/name={field_name}`
 
 **Description:**  
-This filter allows modifications to individual form field attributes before they are added to the field list. The filter tag is dynamic, utilizing the name of the field being processed.
+This filter allows modifications to individual form field attributes before they are added to the field list. The filter tag is dynamic, utilizing the name of the field being processed. Returning `false` instead of the `$field` will remove the field from the form.
 
 **Usage Example:**  
 ```php
